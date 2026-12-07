@@ -42,9 +42,9 @@ rootProject.plugins.withType<org.jetbrains.kotlin.gradle.targets.js.yarn.YarnPlu
         resolution("qs", "6.16.0")
         resolution("diff", "5.2.2")
         resolution("cookie", "0.7.2")
-        resolution("cross-spawn", "7.0.6")
+        resolution("cross-spawn", "7.1.2")
         resolution("braces", "3.0.3")
-        resolution("follow-redirects", "1.16.0")
+        resolution("follow-redirects", "1.16.3")
         resolution("rollup", "2.80.0")
         resolution("source-map-js", "1.2.2")
     }
